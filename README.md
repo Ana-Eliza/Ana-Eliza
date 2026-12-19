@@ -10,14 +10,6 @@ Profissional de **Infraestrutura de TI e Redes**  com foco em **Cloud Computing 
 
 ---
 
-### 🛠️ Competências & Tecnologias
-
-* **Cloud (AWS):** EC2, VPC, IAM (Users, Roles e Instance Profiles), S3, Systems Manager (Session Manager), Amazon ECR, Amazon ECS e AWS CLI.
-* **Sistemas & Automação:** Linux (Ubuntu, Amazon Linux), Shell Script (Bash), Git & GitHub.
-* **Containers & Redes:** Docker, Docker Compose, arquitetura cliente-servidor, protocolos de rede, firewall e *hardening*.
-
----
-
 ### 📫 Onde me encontrar
 
 * **LinkedIn:** [https://linkedin.com](https://linkedin.com)
