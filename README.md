@@ -6,5 +6,5 @@ Profissional de **Infraestrutura de TI e Redes**  com foco em **Cloud Computing 
 
 ### 🚀 Projeto em Destaque
 
-* **[☁️ Cloud-infra-labs](https://github.com/Ana-Eliza)** — Portfólio prático documentando arquiteturas na AWS, automação com Shell Script, *hardening* de acesso (SSM vs. SSH) e deploy de aplicações containerizadas (Docker, ECR, ECS e S3).
+* **[☁️ Cloud-infra-labs](https://github.com/Ana-Eliza/cloud-infra-labs)** — Portfólio prático documentando arquiteturas na AWS, automação com Shell Script, *hardening* de acesso (SSM vs. SSH) e deploy de aplicações containerizadas (Docker, ECR, ECS e S3).
 
