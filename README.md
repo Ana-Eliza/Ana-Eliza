@@ -8,8 +8,3 @@ Profissional de **Infraestrutura de TI e Redes**  com foco em **Cloud Computing 
 
 * **[☁️ AWS Cloud & Infrastructure Labs](https://github.com)** — Portfólio prático documentando arquiteturas na AWS, automação com Shell Script, *hardening* de acesso (SSM vs. SSH) e deploy de aplicações containerizadas (Docker, ECR, ECS e S3).
 
----
-
-### 📫 Onde me encontrar
-
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
