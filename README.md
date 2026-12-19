@@ -1,6 +1,6 @@
 ### Olá! Eu sou a Ana Eliza 👋
 
-Profissional de **Infraestrutura de TI e Redes**  com foco em **Cloud Computing (AWS), Automação Linux, Containers e Segurança**, aplicando experiência prática de ambientes críticos na construção e operação de arquiteturas modernas na nuvem.
+Profissional de **Infraestrutura de TI e Redes**  com foco em **Cloud Computing (AWS), Automação , Containers e Segurança**, aplicando experiência prática de ambientes críticos na construção e operação de arquiteturas modernas na nuvem.
 
 ---
 
